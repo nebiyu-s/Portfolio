@@ -38,12 +38,17 @@ main {
 header {
     text-align: center;
     padding: 2rem 1rem;
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(135deg, #1f5fa8, #0b2d55);
+    color: white;
 }
 
 footer {
     text-align: center;
     padding: 1.5rem 1rem;
     margin-top: 3rem;
+    background-color: #22313f;
+    color: rgba(255, 255, 255, 0.8);
 }
 
 #logo,
@@ -115,6 +120,7 @@ pre {
 
 .btn {
     background-color: #1f5fa8;
+    background-image: linear-gradient(135deg, #1f5fa8, #174a84);
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -126,6 +132,7 @@ pre {
 
 .btn-secondary {
     background-color: #5a6b7d;
+    background-image: linear-gradient(135deg, #5a6b7d, #445566);
 }
 
 .card {
@@ -156,6 +163,7 @@ aside {
 
 aside {
     border-left: 6px solid hsl(37, 91%, 55%);
+    background-image: radial-gradient(circle at top left, #fff3dc, white 70%);
 }
 
 fieldset {
@@ -171,7 +179,11 @@ label[for^="lvl"] {
 
 /* ---------- Contact ---------- */
 #contact {
-    background-color: #e8eef6;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+                      url("../images/contact-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 /* ---------- Combinators ---------- */
@@ -270,10 +282,12 @@ a:active {
 
 .btn:hover {
     background-color: #174a84;
+    background-image: linear-gradient(135deg, #174a84, #0b2d55);
 }
 
 .btn-secondary:hover {
     background-color: #445566;
+    background-image: linear-gradient(135deg, #445566, #22313f);
 }
 
 ol li:first-child {
@@ -286,6 +300,48 @@ tbody tr:nth-child(even) {
 
 .card:hover {
     background-color: #f4f6f9;
+}
+
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
+}
+
+/* ---------- Header text ---------- */
+header h1 {
+    color: white;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: white;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: hsl(37, 91%, 55%);
+    background-image: none;
+    color: #22313f;
+}
+
+header .btn:hover {
+    background-color: hsl(37, 91%, 45%);
+    background-image: none;
+}
+
+dialog::backdrop {
+    background-color: rgba(11, 45, 85, 0.6);
 }
 
 /* ---------- Tables ---------- */
