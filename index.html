@@ -27,9 +27,9 @@
              width="200"
              height="200">
 
-        <p>Fourth-year Software Engineering student and aspiring AI engineer.</p>
+        <p class="tagline">Fourth-year Software Engineering student and aspiring AI engineer.</p>
 
-        <button type="button"
+        <button type="button" class="btn"
                 onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 
         <dialog id="hireDialog">
@@ -206,7 +206,7 @@
     <section id="projects">
         <h2>Projects</h2>
 
-        <article>
+        <article class="card">
             <h3>C++ Console-Based Stock Market Simulator</h3>
 
             <p>
@@ -220,7 +220,7 @@
             </p>
         </article>
 
-        <article>
+        <article class="card">
             <h3>Simple Calculator</h3>
 
             <img src="images/project-calculator.png"
@@ -234,7 +234,7 @@
             </p>
         </article>
 
-        <article>
+        <article class="card">
             <h3>Library Management System</h3>
 
             <img src="images/project-library.png"
@@ -432,8 +432,8 @@ int main() {
                 <label for="copy">Send me a copy of this message</label>
             </fieldset>
 
-            <button type="submit">Send Message</button>
-            <button type="reset">Clear</button>
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn btn-secondary">Clear</button>
         </form>
 
     </section>

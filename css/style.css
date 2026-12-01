@@ -22,6 +22,14 @@ body {
     line-height: 1.6;
 }
 
+/* ---------- Headings ---------- */
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+    font-weight: 600;
+}
+
 h1 {
     color: #1f5fa8;
     font-size: 2.5rem;
@@ -60,4 +68,53 @@ blockquote {
 code,
 pre {
     font-family: 'Courier New', monospace;
+}
+
+/* ---------- Components ---------- */
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #5a6b7d;
+    letter-spacing: 1px;
+}
+
+.btn {
+    background-color: #1f5fa8;
+    color: white;
+    font-family: inherit;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #5a6b7d;
+}
+
+.card {
+    background-color: white;
+}
+
+/* ---------- Contact ---------- */
+#contact {
+    background-color: #e8eef6;
+}
+
+/* ---------- Combinators ---------- */
+nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+.card > p {
+    color: #5a6b7d;
+}
+
+h2 + p {
+    font-size: 1.1rem;
+}
+
+legend ~ label {
+    font-weight: 600;
 }
