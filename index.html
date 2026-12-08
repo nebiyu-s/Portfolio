@@ -19,29 +19,31 @@
     <header id="top">
         <canvas id="logo" width="120" height="120">Nebiyu Yalemeta logo</canvas>
 
-        <h1>Nebiyu Yalemeta</h1>
-
         <img src="images/profiles.png"
              alt="Portrait of Nebiyu Yalemeta"
              title="Nebiyu Yalemeta"
              width="200"
              height="200">
 
-        <p class="tagline">Fourth-year Software Engineering student and aspiring AI engineer.</p>
+        <div class="hero-text">
+            <h1>Nebiyu Yalemeta</h1>
 
-        <button type="button" class="btn"
-                onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+            <p class="tagline">Fourth-year Software Engineering student and aspiring AI engineer.</p>
 
-        <dialog id="hireDialog">
-            <h2>Available for internships</h2>
-            <p>I am available for internships and freelance web projects from June 2027.</p>
-            <p>
-                <a href="#contact">Send me a message</a> or
-                <a href="files/Nebiyu_Yalemeta_CV.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.
-            </p>
-            <button type="button"
-                    onclick="document.getElementById('hireDialog').close()">Close</button>
-        </dialog>
+            <button type="button" class="btn"
+                    onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+
+            <dialog id="hireDialog">
+                <h2>Available for internships</h2>
+                <p>I am available for internships and freelance web projects from June 2027.</p>
+                <p>
+                    <a href="#contact">Send me a message</a> or
+                    <a href="files/Nebiyu_Yalemeta_CV.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.
+                </p>
+                <button type="button"
+                        onclick="document.getElementById('hireDialog').close()">Close</button>
+            </dialog>
+        </div>
 
     </header>
 
@@ -153,23 +155,23 @@
 
         <h3>Skill Levels</h3>
 
-        <p>
+        <p class="skill-level">
             <label for="lvl-html">HTML</label>
             <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
         </p>
 
-        <p>
+        <p class="skill-level">
             <label for="lvl-python">Python</label>
             <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
         </p>
 
-        <p>
+        <p class="skill-level">
             <label for="lvl-javascript">JavaScript</label>
             <meter id="lvl-javascript" value="0.2" min="0" max="1"
                    low="0.3" high="0.7" optimum="1">20%</meter>
         </p>
 
-        <p>
+        <p class="skill-level">
             <label for="lvl-cpp">C++</label>
             <meter id="lvl-cpp" value="0.6" min="0" max="1">60%</meter>
         </p>
@@ -298,32 +300,38 @@ int main() {
     <section id="contact">
         <h2>Contact</h2>
 
-        <p>
-            Address:<br>
-            Addis Ababa,<br>
-            Ethiopia
-        </p>
+        <div class="contact-links">
+            <p>
+                Address:<br>
+                Addis Ababa,<br>
+                Ethiopia
+            </p>
 
-        <p>
-            Email:
-            <a href="mailto:nyalemgeta@gmail.com">
-                nyalemgeta@gmail.com
-            </a>
-        </p>
+            <p>
+                Email:
+                <a href="mailto:nyalemgeta@gmail.com">
+                    nyalemgeta@gmail.com
+                </a>
+            </p>
 
-        <p>
-            Phone:
-            <a href="tel:+251989657873">
-                +251&nbsp;989&nbsp;657&nbsp;873
-            </a>
-        </p>
+            <p>
+                Phone:
+                <a href="tel:+251989657873">
+                    +251&nbsp;989&nbsp;657&nbsp;873
+                </a>
+            </p>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/nebiyu-s" target="_blank" rel="noopener noreferrer">
-                github.com/nebiyu-s
-            </a>
-        </p>
+            <p>
+                GitHub:
+                <a href="https://github.com/nebiyu-s" target="_blank" rel="noopener noreferrer">
+                    github.com/nebiyu-s
+                </a>
+            </p>
+
+            <p>
+                <a href="files/Nebiyu_Yalemeta_CV.pdf" download>Download CV</a>
+            </p>
+        </div>
 
         <h3>Connect with Me</h3>
 
