@@ -123,133 +123,145 @@
     <section id="skills">
         <h2>Skills</h2>
 
-        <ul>
-            <li>Programming Languages
+        <div class="skills-grid">
+            <div>
                 <ul>
-                    <li>Python</li>
-                    <li>C++</li>
-                    <li>Java</li>
+                    <li>Programming Languages
+                        <ul>
+                            <li>Python</li>
+                            <li>C++</li>
+                            <li>Java</li>
+                        </ul>
+                    </li>
+
+                    <li>Web Development
+                        <ul>
+                            <li><abbr title="HyperText Markup Language">HTML</abbr></li>
+                        </ul>
+                    </li>
+
+                    <li>Tools
+                        <ul>
+                            <li>Visual Studio Code</li>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </li>
+
+                    <li>Soft Skills
+                        <ul>
+                            <li>Teamwork</li>
+                        </ul>
+                    </li>
                 </ul>
-            </li>
+            </div>
 
-            <li>Web Development
-                <ul>
-                    <li><abbr title="HyperText Markup Language">HTML</abbr></li>
-                </ul>
-            </li>
+            <div>
+                <h3>Skill Levels</h3>
 
-            <li>Tools
-                <ul>
-                    <li>Visual Studio Code</li>
-                    <li>Git</li>
-                    <li>GitHub</li>
-                </ul>
-            </li>
+                <p class="skill-level">
+                    <label for="lvl-html">HTML</label>
+                    <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+                </p>
 
-            <li>Soft Skills
-                <ul>
-                    <li>Teamwork</li>
-                </ul>
-            </li>
-        </ul>
+                <p class="skill-level">
+                    <label for="lvl-python">Python</label>
+                    <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+                </p>
 
-        <h3>Skill Levels</h3>
+                <p class="skill-level">
+                    <label for="lvl-javascript">JavaScript</label>
+                    <meter id="lvl-javascript" value="0.2" min="0" max="1"
+                           low="0.3" high="0.7" optimum="1">20%</meter>
+                </p>
 
-        <p class="skill-level">
-            <label for="lvl-html">HTML</label>
-            <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
-        </p>
+                <p class="skill-level">
+                    <label for="lvl-cpp">C++</label>
+                    <meter id="lvl-cpp" value="0.6" min="0" max="1">60%</meter>
+                </p>
 
-        <p class="skill-level">
-            <label for="lvl-python">Python</label>
-            <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
-        </p>
+                <h3>Skill Chart</h3>
+                <canvas id="skill-chart" width="300" height="150">
+                    Bar chart showing my skill levels
+                </canvas>
+            </div>
 
-        <p class="skill-level">
-            <label for="lvl-javascript">JavaScript</label>
-            <meter id="lvl-javascript" value="0.2" min="0" max="1"
-                   low="0.3" high="0.7" optimum="1">20%</meter>
-        </p>
+            <div>
+                <h3>My Learning Roadmap</h3>
 
-        <p class="skill-level">
-            <label for="lvl-cpp">C++</label>
-            <meter id="lvl-cpp" value="0.6" min="0" max="1">60%</meter>
-        </p>
+                <ol>
+                    <li>Strengthen my Python fundamentals</li>
+                    <li>Learn Python libraries for AI</li>
+                    <li>Learn NumPy and Pandas</li>
+                    <li>Study machine learning fundamentals</li>
+                    <li>Build practical AI applications</li>
+                    <li>Publish my projects on GitHub</li>
+                </ol>
+            </div>
 
-        <h3>Skill Chart</h3>
-        <canvas id="skill-chart" width="300" height="150">
-            Bar chart showing my skill levels
-        </canvas>
+            <div>
+                <h3>Tools I Use</h3>
 
-        <h3>My Learning Roadmap</h3>
+                <dl>
+                    <dt>Visual Studio Code</dt>
+                    <dd>My code editor for writing and managing programs.</dd>
 
-        <ol>
-            <li>Strengthen my Python fundamentals</li>
-            <li>Learn Python libraries for AI</li>
-            <li>Learn NumPy and Pandas</li>
-            <li>Study machine learning fundamentals</li>
-            <li>Build practical AI applications</li>
-            <li>Publish my projects on GitHub</li>
-        </ol>
+                    <dt>Git</dt>
+                    <dd>A version control tool for tracking code changes.</dd>
 
-        <h3>Tools I Use</h3>
-
-        <dl>
-            <dt>Visual Studio Code</dt>
-            <dd>My code editor for writing and managing programs.</dd>
-
-            <dt>Git</dt>
-            <dd>A version control tool for tracking code changes.</dd>
-
-            <dt>GitHub</dt>
-            <dd>A platform for hosting and sharing my projects.</dd>
-        </dl>
+                    <dt>GitHub</dt>
+                    <dd>A platform for hosting and sharing my projects.</dd>
+                </dl>
+            </div>
+        </div>
     </section>
 
     <section id="projects">
         <h2>Projects</h2>
 
-        <article class="card">
-            <h3>C++ Console-Based Stock Market Simulator</h3>
+        <div class="project-grid">
+            <article class="card">
+                <h3>C++ Console-Based Stock Market Simulator</h3>
 
-            <p>
-                A C++ console application that simulates a simple market.
-                It allows users to manage products, search for products,
-                view available items, and save product information.
-            </p>
+                <p>
+                    A C++ console application that simulates a simple market.
+                    It allows users to manage products, search for products,
+                    view available items, and save product information.
+                </p>
 
-            <p>
-                Technologies used: C++ and file handling.
-            </p>
-        </article>
+                <p>
+                    Technologies used: C++ and file handling.
+                </p>
+            </article>
 
-        <article class="card">
-            <h3>Simple Calculator</h3>
+            <article class="card">
+                <h3>Simple Calculator</h3>
 
-            <img src="images/project-calculator.png"
-                 alt="Calculator project screenshot"
-                 width="400"
-                 height="250">
+                <img src="images/project-calculator.png"
+                     alt="Calculator project screenshot"
+                     width="400"
+                     height="250">
 
-            <p>
-                A calculator program that performs addition,
-                subtraction, multiplication, and division.
-            </p>
-        </article>
+                <p>
+                    A calculator program that performs addition,
+                    subtraction, multiplication, and division.
+                </p>
+            </article>
 
-        <article class="card">
-            <h3>Library Management System <span class="badge">New</span></h3>
+            <article class="card">
+                <h3>Library Management System <span class="badge">New</span></h3>
 
-            <img src="images/project-library.png"
-                 alt="Library Management System screenshot"
-                 width="400"
-                 height="250">
+                <img src="images/project-library.png"
+                     alt="Library Management System screenshot"
+                     width="400"
+                     height="250">
 
-            <p>
-                A console program for managing the borrowing
-                and returning of books.
-            </p>
-        </article>
+                <p>
+                    A console program for managing the borrowing
+                    and returning of books.
+                </p>
+            </article>
+        </div>
 
         <article>
             <h3>My First Program</h3>
