@@ -12,6 +12,7 @@
     --bg: #f4f6f9;
     --surface: white;
     --border: #d5dde8;
+    --row-alt: #eef2f7;
     --overlay: rgba(255, 255, 255, 0.88);
     --glow: #fff3dc;
     --space: 1rem;
@@ -161,6 +162,11 @@ video {
     height: auto;
 }
 
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 iframe {
     display: block;
     max-width: 100%;
@@ -181,6 +187,7 @@ fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
     border: 2px solid var(--border);
+    min-width: 0;
 }
 
 label[for^="lvl"] {
@@ -233,6 +240,15 @@ textarea {
     padding: 0.4rem;
     background-color: var(--surface);
     color: var(--text);
+}
+
+select,
+textarea {
+    max-width: 100%;
+}
+
+.table-wrap {
+    overflow-x: auto;
 }
 
 abbr[title] {
@@ -308,7 +324,7 @@ ol li:first-child {
 }
 
 tbody tr:nth-child(even) {
-    background-color: #eef2f7;
+    background-color: var(--row-alt);
 }
 
 .card:hover {
@@ -570,4 +586,77 @@ footer p:only-child {
 
 .skills-grid dd {
     margin-left: 0;
+}
+
+/* ---------- Lab 26: Responsive design ---------- */
+@media (max-width: 900px) {
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #top {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-text h1,
+    .hero-text .tagline {
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    .project-grid,
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .screenshot {
+        float: none;
+        width: 100%;
+        margin: 0 0 1rem;
+    }
+
+    section,
+    aside {
+        padding: 1rem;
+    }
+
+    nav a {
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #6ea8ff;
+        --text: #e4e9f0;
+        --muted: #a9b6c6;
+        --bg: #0f1722;
+        --surface: #1b2635;
+        --border: #2c3a4d;
+        --row-alt: #2c3a4d;
+        --overlay: rgba(15, 23, 34, 0.9);
+        --glow: #3a2e17;
+    }
+
+    mark {
+        color: var(--text);
+    }
+}
+
+@media (pointer: coarse) {
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
 }
