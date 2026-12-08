@@ -16,7 +16,7 @@
 </head>
 <body>
 
-    <header>
+    <header id="top">
         <canvas id="logo" width="120" height="120">Nebiyu Yalemeta logo</canvas>
 
         <h1>Nebiyu Yalemeta</h1>
@@ -43,15 +43,16 @@
                     onclick="document.getElementById('hireDialog').close()">Close</button>
         </dialog>
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#education">Education</a>
-            <a href="#contact">Contact</a>
-            <a href="projects.html">All Projects</a>
-        </nav>
     </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="projects.html">All Projects</a>
+    </nav>
 
     <main>
 
@@ -235,7 +236,7 @@
         </article>
 
         <article class="card">
-            <h3>Library Management System</h3>
+            <h3>Library Management System <span class="badge">New</span></h3>
 
             <img src="images/project-library.png"
                  alt="Library Management System screenshot"
@@ -485,5 +486,6 @@ int main() {
             chartCtx.fillText(skill.name, x + 22.5, 147);
         });
     </script>
+    <a href="#top" class="back-to-top">↑ Top</a>
 </body>
 </html>
